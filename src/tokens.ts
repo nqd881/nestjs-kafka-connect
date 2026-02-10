@@ -1,0 +1,1 @@
+export const CLIENT_OPTIONS = Symbol("KAFKA_CONNECT_CLIENT_OPTIONS");
